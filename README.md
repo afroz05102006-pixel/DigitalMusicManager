@@ -61,3 +61,11 @@ On Windows, run `dmm.exe` instead of `./dmm`.
 | `dmm.c` | Linked list and all menu commands |
 | `musicPlaylist.txt` | Sample data |
 | `Makefile` | Build instructions |
+
+## Run with Docker
+
+```bash
+docker compose run --rm dmm
+```
+
+Your changes are saved to `musicPlaylist.txt` on your computer.

@@ -1,0 +1,8 @@
+services:
+  dmm:
+    build: .
+    stdin_open: true
+    tty: true
+    volumes:
+      # keeps your playlist changes on your computer after the container stops
+      - ./musicPlaylist.txt:/app/musicPlaylist.txt
