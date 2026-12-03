@@ -1,0 +1,6 @@
+"Swift, Taylor",1989,Shake It Off,Pop,3:39,5,4
+Drake,Nothing Was The Same,Hold On We're Going Home,Rap,3:48,2,5
+Coldplay,A Rush of Blood to the Head,The Scientist,Rock,5:09,7,5
+Adele,21,Rolling in the Deep,Pop,3:48,4,4
+Queen,A Night at the Opera,Bohemian Rhapsody,Rock,5:55,10,5
+Eminem,The Marshall Mathers LP,Stan,Rap,6:44,3,3

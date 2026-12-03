@@ -1,0 +1,6 @@
+dmm
+dmm.exe
+*.o
+*.out
+.vscode/
+.DS_Store
